@@ -1,0 +1,9 @@
+# Only source code is tracked
+.vscode/
+C++ executables/
+*.exe
+*.txt
+__pycache__/
+
+# Stray empty clone of the remote (safe to delete)
+/AdventOfCode2026/
