@@ -37,7 +37,7 @@ void print_input(vector<string> lines) {
 }
 
 int main() {
-    ifstream file("day_01.txt");
+    ifstream file("./day_01/day_01.txt");
     if (!file) { cerr << "can't open file\n"; return 1; } 
 
     vector<string> lines = format_input(file);

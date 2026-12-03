@@ -39,9 +39,20 @@ vector<string> format_input(istream& file) {
     return lines;
 }
 
-void print_input(vector<string> lines) {
-    for (const string& line : lines) {
-        cout << line << "\\n";
+template <typename T>
+void print_input(vector<T> lines) {
+    for (const auto& line : lines) {
+        cout << line << "\n";
+    }
+}
+
+template <typename T>
+void print_grid(const vector<vector<T>>& grid) {
+    for (const auto& row : grid) {
+        for (const auto& item : row) {
+            cout << item << '\t';
+        }
+        cout << endl;
     }
 }
 
